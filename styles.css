@@ -35,15 +35,18 @@
     padding: 12px 16px;
     border: none;
     border-radius: 4px;
+    cursor: pointer;
 }
 #bkimg{
     margin: 0 auto;
     padding: 115px 120px 179px 120px;
     background-image: url(./assets/hero-bg.png);
+    background-repeat: no-repeat;
 }
 .bkimg-info{
     width: 97%;
     text-align: center;
+    background-repeat: no-repeat;
 }
 .bkbtn1{
     border: none;
@@ -53,6 +56,7 @@
     color: #30B868;
   padding: 8px 12px; 
   margin-bottom: 16px;
+  cursor: pointer;
 }
 .bkbtn1 .dot{
     text-align: center;
@@ -90,6 +94,7 @@
     border: none;
     border-radius: 4px; 
     margin-top: 32px;
+    cursor: pointer;
 }
 .btn2 .btn2wt{
     padding: 16.5px 10px 16.5px 25px;
@@ -104,7 +109,9 @@
     margin-top: 32px;
     background: none;
     color: #FFFFFF;
-    border: #FFFFFF solid 2px
+    border: #FFFFFF solid 2px;
+    cursor: pointer;
+    
 }
 #card-dtls{
      width: 97%;
@@ -154,4 +161,86 @@ margin-bottom: 16px;
 }
 .card .card-info p{
     padding-top: 16px;
+}
+#extrainfo{
+   width: 97%;
+    max-width: 1600px;
+    display: flex;
+    padding: 120px;
+    gap: 60px;
+}
+#extrainfo .infowrt{
+    padding: 102px 0 120px 0;
+}
+#extrainfo .infowrt h6{
+    color: #469165;
+    font-size: 16px;
+    font-weight: 500px;
+    padding-bottom: 16px;
+}
+#extrainfo .infowrt h1{
+    font-size: 48px;
+    font-weight: bold;
+    color: #001931;
+    padding-bottom: 16px;
+}
+#extrainfo .infowrt p{
+    font-size: 16px;
+    font-weight: 400px;
+    color: #627382;
+    padding-bottom: 40px;
+}
+.line{
+    list-style: none;
+    font-size: 16px;
+    font-weight: 500px;
+}
+#chlng{
+     width: 97%;
+    max-width: 1360px;
+    text-align: center;
+    padding-top:0 120px 120px 120px;
+    background-color: #F7F6F2;
+    margin-left: 100px;
+}
+#chlng h1{
+    font-size: 40px;
+    font-weight: bold;
+     padding-top: 80px;
+}
+#chlng p{
+    font-size: 16px;
+    font-weight: 400;
+    padding-top: 16px;
+}
+.xr{
+    padding-bottom: 80px;
+}
+#footerabs{
+     width: 97%px;
+    height: 340px;
+    background-color: #001931;
+    align-items: center;
+    text-align: center;
+}
+.footerlogo{
+   padding: 120px 120px 80px 120px;
+    display: flex;
+    justify-content: space-around;
+}
+.social h6{
+    font-size: 20px;
+    font-weight: 500px;
+    color: #FFFFFF;
+    padding-bottom: 16px;
+}
+.social i{
+    color: #FFFFFF;
+}
+.lastabc{
+    font-size: 16px;
+    font-weight: 400;
+    padding: 30px 120px;
+    color: #FFFFFF;
+    border-top: #FAFAFA solid 1px;
 }
