@@ -1,9 +1,125 @@
 *{
     margin: 0;
     padding: 0;
-    
+    box-sizing: border-box;
 }
 .inter{
   font-family: "Inter", sans-serif;
   font-optical-sizing: auto;
+}
+#heading{
+    width: 97%;
+    max-width: 1600px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    align-items: center;
+}
+.manu {
+    display: flex;
+    justify-content: space-around;
+    gap: 32px;
+    list-style-type: none;
+}
+.manu a{
+    text-decoration: none;
+    color: black;
+}
+#heading .btn{
+    width: 164px;
+    height: 44px;
+    background-color:#30B868;
+    color:#FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 4px;
+}
+#bkimg{
+    margin: 0 auto;
+    padding: 115px 120px 179px 120px;
+    background-image: url(./assets/hero-bg.png);
+}
+.bkimg-info{
+    width: 97%;
+    text-align: center;
+}
+.bkbtn1{
+    border: none;
+    font-size: 16px;
+    font-weight: 500px;
+    border-radius: 1000px;
+    color: #30B868;
+  padding: 8px 12px; 
+  margin-bottom: 16px;
+}
+.bkbtn1 .dot{
+    text-align: center;
+    background-color: #30B868;
+}
+.dot{
+    border-radius: 50%;
+    width: 16px;
+    height: 16px;
+    box-shadow: 0 0 0 4px #c8e6c9;
+}
+.bkimg-info .hh1{
+    color: #FFFFFF;
+    font-size: 72px;
+    font-weight: bold;
+}
+.bkimg-info .hh2{
+     font-size: 72px;
+    font-weight: bold;
+    color: #30B868;
+    margin-bottom: 16px;
+}
+.bkimg-info p{
+    font-size: 18px;
+    font-weight: 400px;
+    color: #FFFFFF;
+}
+.btn2{
+    width: 251px;
+    height: 52px;
+    background-color:#30B868;
+    color:#FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 4px; 
+    margin-top: 32px;
+}
+.btn2 .btn2wt{
+    padding: 16.5px 10px 16.5px 25px;
+}
+.btn3{
+      width: 198px;
+    height: 57px;
+     margin-top: 32px; 
+     font-size: 16px;
+    font-weight: 600;
+     border-radius: 4px; 
+    margin-top: 32px;
+    background: none;
+    color: #FFFFFF;
+    border: #FFFFFF solid 2px
+}
+#card-dtls{
+     width: 97%;
+    max-width: 1600px;
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 40px;
+}
+#card-dtls h1{
+font-size: 48px;
+font-weight: bold;
+margin-bottom: 16px;
+}
+#card-dtls p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #627382;
 }
