@@ -123,3 +123,35 @@ margin-bottom: 16px;
     font-weight: 400;
     color: #627382;
 }
+.card{
+    display: flex;
+    padding-top: 44px;
+}
+.card .card-info{
+    margin: 0 24px 0 24px;
+    width: 322px;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
+    background: rgba(255, 255, 255, 1);
+}
+.card .card-info .cardimg{
+    background:#F95555;
+    height: 60px;
+    width: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 60px 60px;
+    border-radius: 50%;
+    margin: 60px; 
+}
+.card .card-info h3{
+    font-size: 24px;
+    font-weight: 600px;
+}
+.card .card-info p{
+    padding-top: 16px;
+}
